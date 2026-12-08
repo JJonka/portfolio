@@ -10,7 +10,16 @@ export const metadata: Metadata = {
     description:
       "Here's a look at my professional journey — the roles I've held, the companies I've worked for, and the technologies I've used along the way.",
     url: "/experience/work",
-    images: [{ url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" }],
+    images: [
+      { url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Joanna Jurasz — Fullstack Developer",
+    description:
+      "Here's a look at my professional journey — the roles I've held, the companies I've worked for, and the technologies I've used along the way.",
+    images: ["/og-image.png"],
   },
 };
 import { ExperienceSectionNav } from "../../../components/ExperienceSectionNav";
@@ -27,7 +36,7 @@ const formatPeriod = (start: Date, end: Date | null) => {
   const fmt = (d: Date) =>
     d.toLocaleDateString("en-US", { month: "short", year: "numeric" });
   return `${fmt(start)} – ${end ? fmt(end) : "Present"}`;
-}
+};
 
 const WorkExperiencePage = async () => {
   const experiences = await db.experience.findMany({

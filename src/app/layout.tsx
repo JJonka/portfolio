@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Joanna Jurasz — fullstack Developers",
+    title: "Joanna Jurasz — Fullstack Developer",
     description:
       "I'm a fullstack developer building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
     images: ["/og-image.png"],

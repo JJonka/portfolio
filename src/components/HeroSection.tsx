@@ -11,7 +11,9 @@ const HeroSection = async () => {
   const profile = await getProfile();
 
   return (
-    <section className={"mx-auto flex max-w-5xl flex-col gap-10 px-6 lg:flex-row"}>
+    <section
+      className={"mx-auto flex max-w-5xl flex-col gap-10 px-6 lg:flex-row"}
+    >
       <div className="order-2 flex flex-col justify-center text-left lg:order-1 lg:basis-2/5">
         <h1 className="text-foreground text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
           Hi, <br />
@@ -24,10 +26,10 @@ const HeroSection = async () => {
 
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
-            href="/contact"
+            href="/assistant"
             className="bg-accent text-background hover:bg-blue rounded-full px-6 py-3 text-sm font-semibold shadow-sm transition-colors"
           >
-            Get in Touch
+            AI Assistant
           </Link>
           <Link
             href="/experience"
