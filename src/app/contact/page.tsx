@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { ContactLinks, ContactLinksSkeleton } from "../../components/ContactLinks";
+import {
+  ContactLinks,
+  ContactLinksSkeleton,
+} from "../../components/ContactLinks";
 import PinIcon from "../../components/svgs/pin.svg";
 
 export const metadata: Metadata = {
@@ -36,7 +39,7 @@ const ContactPage = () => {
       <div className="mt-17 flex flex-col items-center gap-5">
         <PinIcon className="text-foreground h-15 w-15" aria-hidden="true" />
         <p className="text-muted text-md lg:text-lg">
-          Home base: Żywiec. Remote reach: anywhere.
+          Home base: Poland. Remote reach: anywhere.
         </p>
       </div>
     </div>
