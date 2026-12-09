@@ -57,6 +57,11 @@ const RecommendationsPage = async () => {
                       &ldquo;{parse(rec.text)}&rdquo;
                     </ExpandableText>
                   </blockquote>
+                  {rec.isTranslated && (
+                    <p className="text-muted mt-2 text-xs italic">
+                      - translated by Google Translate
+                    </p>
+                  )}
                   <div className="mt-4 flex items-center gap-3">
                     <div className="bg-surface text-accent flex h-10 w-10 items-center justify-center rounded-full text-sm font-semibold">
                       {rec.authorName

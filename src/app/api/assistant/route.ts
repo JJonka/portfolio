@@ -3,6 +3,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { Ratelimit } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
 import { db } from "../../../lib/db";
+import { parseDescription } from "../../../lib/experienceDescription";
 
 export const runtime = "nodejs";
 
@@ -50,17 +51,16 @@ export async function POST(req: NextRequest) {
     d.toLocaleDateString("en-US", { month: "short", year: "numeric" });
 
   const experienceBlock = experiences
-    .map(
-      (e) =>
-        `- ${e.role} at ${e.company} (${fmt(e.startDate)} – ${e.endDate ? fmt(e.endDate) : "Present"})\n  Technologies: ${e.technologies ?? "N/A"}\n  ${
-          e.description
-            ? `Description: ${e.description
-                .replace(/<[^>]+>/g, " ")
-                .replace(/\s+/g, " ")
-                .trim()}`
-            : ""
-        }`,
-    )
+    .map((e) => {
+      const d = parseDescription(e.description);
+      const lines = d
+        ? [
+            d.summary && `Description: ${d.summary}`,
+            ...d.highlights.map((h) => `  - ${h}`),
+          ].filter(Boolean)
+        : [];
+      return `- ${e.role} at ${e.company} (${fmt(e.startDate)} – ${e.endDate ? fmt(e.endDate) : "Present"})\n  Technologies: ${e.technologies ?? "N/A"}${lines.length ? `\n  ${lines.join("\n  ")}` : ""}`;
+    })
     .join("\n\n");
 
   const systemPrompt = `You are an AI assistant representing ${profile?.name ?? "Joanna Jurasz"}, a fullstack developer. You speak on her behalf to recruiters and visitors viewing her portfolio.

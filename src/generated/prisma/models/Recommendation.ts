@@ -42,6 +42,7 @@ export type RecommendationMinAggregateOutputType = {
   text: string | null
   date: Date | null
   linkedinUrl: string | null
+  isTranslated: boolean | null
 }
 
 export type RecommendationMaxAggregateOutputType = {
@@ -52,6 +53,7 @@ export type RecommendationMaxAggregateOutputType = {
   text: string | null
   date: Date | null
   linkedinUrl: string | null
+  isTranslated: boolean | null
 }
 
 export type RecommendationCountAggregateOutputType = {
@@ -62,6 +64,7 @@ export type RecommendationCountAggregateOutputType = {
   text: number
   date: number
   linkedinUrl: number
+  isTranslated: number
   _all: number
 }
 
@@ -82,6 +85,7 @@ export type RecommendationMinAggregateInputType = {
   text?: true
   date?: true
   linkedinUrl?: true
+  isTranslated?: true
 }
 
 export type RecommendationMaxAggregateInputType = {
@@ -92,6 +96,7 @@ export type RecommendationMaxAggregateInputType = {
   text?: true
   date?: true
   linkedinUrl?: true
+  isTranslated?: true
 }
 
 export type RecommendationCountAggregateInputType = {
@@ -102,6 +107,7 @@ export type RecommendationCountAggregateInputType = {
   text?: true
   date?: true
   linkedinUrl?: true
+  isTranslated?: true
   _all?: true
 }
 
@@ -199,6 +205,7 @@ export type RecommendationGroupByOutputType = {
   text: string
   date: Date | null
   linkedinUrl: string | null
+  isTranslated: boolean
   _count: RecommendationCountAggregateOutputType | null
   _avg: RecommendationAvgAggregateOutputType | null
   _sum: RecommendationSumAggregateOutputType | null
@@ -232,6 +239,7 @@ export type RecommendationWhereInput = {
   text?: Prisma.StringFilter<"Recommendation"> | string
   date?: Prisma.DateTimeNullableFilter<"Recommendation"> | Date | string | null
   linkedinUrl?: Prisma.StringNullableFilter<"Recommendation"> | string | null
+  isTranslated?: Prisma.BoolFilter<"Recommendation"> | boolean
 }
 
 export type RecommendationOrderByWithRelationInput = {
@@ -242,6 +250,7 @@ export type RecommendationOrderByWithRelationInput = {
   text?: Prisma.SortOrder
   date?: Prisma.SortOrderInput | Prisma.SortOrder
   linkedinUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  isTranslated?: Prisma.SortOrder
 }
 
 export type RecommendationWhereUniqueInput = Prisma.AtLeast<{
@@ -255,6 +264,7 @@ export type RecommendationWhereUniqueInput = Prisma.AtLeast<{
   text?: Prisma.StringFilter<"Recommendation"> | string
   date?: Prisma.DateTimeNullableFilter<"Recommendation"> | Date | string | null
   linkedinUrl?: Prisma.StringNullableFilter<"Recommendation"> | string | null
+  isTranslated?: Prisma.BoolFilter<"Recommendation"> | boolean
 }, "id">
 
 export type RecommendationOrderByWithAggregationInput = {
@@ -265,6 +275,7 @@ export type RecommendationOrderByWithAggregationInput = {
   text?: Prisma.SortOrder
   date?: Prisma.SortOrderInput | Prisma.SortOrder
   linkedinUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  isTranslated?: Prisma.SortOrder
   _count?: Prisma.RecommendationCountOrderByAggregateInput
   _avg?: Prisma.RecommendationAvgOrderByAggregateInput
   _max?: Prisma.RecommendationMaxOrderByAggregateInput
@@ -283,6 +294,7 @@ export type RecommendationScalarWhereWithAggregatesInput = {
   text?: Prisma.StringWithAggregatesFilter<"Recommendation"> | string
   date?: Prisma.DateTimeNullableWithAggregatesFilter<"Recommendation"> | Date | string | null
   linkedinUrl?: Prisma.StringNullableWithAggregatesFilter<"Recommendation"> | string | null
+  isTranslated?: Prisma.BoolWithAggregatesFilter<"Recommendation"> | boolean
 }
 
 export type RecommendationCreateInput = {
@@ -292,6 +304,7 @@ export type RecommendationCreateInput = {
   text: string
   date?: Date | string | null
   linkedinUrl?: string | null
+  isTranslated?: boolean
 }
 
 export type RecommendationUncheckedCreateInput = {
@@ -302,6 +315,7 @@ export type RecommendationUncheckedCreateInput = {
   text: string
   date?: Date | string | null
   linkedinUrl?: string | null
+  isTranslated?: boolean
 }
 
 export type RecommendationUpdateInput = {
@@ -311,6 +325,7 @@ export type RecommendationUpdateInput = {
   text?: Prisma.StringFieldUpdateOperationsInput | string
   date?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   linkedinUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isTranslated?: Prisma.BoolFieldUpdateOperationsInput | boolean
 }
 
 export type RecommendationUncheckedUpdateInput = {
@@ -321,6 +336,7 @@ export type RecommendationUncheckedUpdateInput = {
   text?: Prisma.StringFieldUpdateOperationsInput | string
   date?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   linkedinUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isTranslated?: Prisma.BoolFieldUpdateOperationsInput | boolean
 }
 
 export type RecommendationCreateManyInput = {
@@ -331,6 +347,7 @@ export type RecommendationCreateManyInput = {
   text: string
   date?: Date | string | null
   linkedinUrl?: string | null
+  isTranslated?: boolean
 }
 
 export type RecommendationUpdateManyMutationInput = {
@@ -340,6 +357,7 @@ export type RecommendationUpdateManyMutationInput = {
   text?: Prisma.StringFieldUpdateOperationsInput | string
   date?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   linkedinUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isTranslated?: Prisma.BoolFieldUpdateOperationsInput | boolean
 }
 
 export type RecommendationUncheckedUpdateManyInput = {
@@ -350,6 +368,7 @@ export type RecommendationUncheckedUpdateManyInput = {
   text?: Prisma.StringFieldUpdateOperationsInput | string
   date?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   linkedinUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isTranslated?: Prisma.BoolFieldUpdateOperationsInput | boolean
 }
 
 export type RecommendationCountOrderByAggregateInput = {
@@ -360,6 +379,7 @@ export type RecommendationCountOrderByAggregateInput = {
   text?: Prisma.SortOrder
   date?: Prisma.SortOrder
   linkedinUrl?: Prisma.SortOrder
+  isTranslated?: Prisma.SortOrder
 }
 
 export type RecommendationAvgOrderByAggregateInput = {
@@ -374,6 +394,7 @@ export type RecommendationMaxOrderByAggregateInput = {
   text?: Prisma.SortOrder
   date?: Prisma.SortOrder
   linkedinUrl?: Prisma.SortOrder
+  isTranslated?: Prisma.SortOrder
 }
 
 export type RecommendationMinOrderByAggregateInput = {
@@ -384,10 +405,15 @@ export type RecommendationMinOrderByAggregateInput = {
   text?: Prisma.SortOrder
   date?: Prisma.SortOrder
   linkedinUrl?: Prisma.SortOrder
+  isTranslated?: Prisma.SortOrder
 }
 
 export type RecommendationSumOrderByAggregateInput = {
   id?: Prisma.SortOrder
+}
+
+export type BoolFieldUpdateOperationsInput = {
+  set?: boolean
 }
 
 
@@ -400,6 +426,7 @@ export type RecommendationSelect<ExtArgs extends runtime.Types.Extensions.Intern
   text?: boolean
   date?: boolean
   linkedinUrl?: boolean
+  isTranslated?: boolean
 }, ExtArgs["result"]["recommendation"]>
 
 export type RecommendationSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -410,6 +437,7 @@ export type RecommendationSelectCreateManyAndReturn<ExtArgs extends runtime.Type
   text?: boolean
   date?: boolean
   linkedinUrl?: boolean
+  isTranslated?: boolean
 }, ExtArgs["result"]["recommendation"]>
 
 export type RecommendationSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -420,6 +448,7 @@ export type RecommendationSelectUpdateManyAndReturn<ExtArgs extends runtime.Type
   text?: boolean
   date?: boolean
   linkedinUrl?: boolean
+  isTranslated?: boolean
 }, ExtArgs["result"]["recommendation"]>
 
 export type RecommendationSelectScalar = {
@@ -430,9 +459,10 @@ export type RecommendationSelectScalar = {
   text?: boolean
   date?: boolean
   linkedinUrl?: boolean
+  isTranslated?: boolean
 }
 
-export type RecommendationOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "authorName" | "authorRole" | "authorCompany" | "text" | "date" | "linkedinUrl", ExtArgs["result"]["recommendation"]>
+export type RecommendationOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "authorName" | "authorRole" | "authorCompany" | "text" | "date" | "linkedinUrl" | "isTranslated", ExtArgs["result"]["recommendation"]>
 
 export type $RecommendationPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Recommendation"
@@ -445,6 +475,7 @@ export type $RecommendationPayload<ExtArgs extends runtime.Types.Extensions.Inte
     text: string
     date: Date | null
     linkedinUrl: string | null
+    isTranslated: boolean
   }, ExtArgs["result"]["recommendation"]>
   composites: {}
 }
@@ -875,6 +906,7 @@ export interface RecommendationFieldRefs {
   readonly text: Prisma.FieldRef<"Recommendation", 'String'>
   readonly date: Prisma.FieldRef<"Recommendation", 'DateTime'>
   readonly linkedinUrl: Prisma.FieldRef<"Recommendation", 'String'>
+  readonly isTranslated: Prisma.FieldRef<"Recommendation", 'Boolean'>
 }
     
 
