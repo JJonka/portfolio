@@ -34,6 +34,18 @@ model Experience {
   orderIndex   Int       @default(0)
 }
 
+model Project {
+  id           Int      @id @default(autoincrement())
+  title        String
+  description  Json?    // { summary: string, highlights: string[] }
+  technologies String?  @default("")
+  imageUrl     String?
+  liveUrl      String?
+  repoUrl      String?
+  orderIndex   Int      @default(0)
+  createdAt    DateTime @default(now())
+}
+
 model Recommendation {
   id            Int       @id @default(autoincrement())
   authorName    String

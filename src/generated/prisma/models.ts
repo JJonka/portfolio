@@ -10,6 +10,7 @@
  */
 export type * from './models/Profile'
 export type * from './models/Experience'
+export type * from './models/Project'
 export type * from './models/Recommendation'
 export type * from './models/Message'
 export type * from './commonInputTypes'
