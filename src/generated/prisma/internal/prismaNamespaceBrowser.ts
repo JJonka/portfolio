@@ -53,6 +53,7 @@ export const AnyNull = runtime.AnyNull
 export const ModelName = {
   Profile: 'Profile',
   Experience: 'Experience',
+  Project: 'Project',
   Recommendation: 'Recommendation',
   Message: 'Message'
 } as const
@@ -104,6 +105,21 @@ export const ExperienceScalarFieldEnum = {
 } as const
 
 export type ExperienceScalarFieldEnum = (typeof ExperienceScalarFieldEnum)[keyof typeof ExperienceScalarFieldEnum]
+
+
+export const ProjectScalarFieldEnum = {
+  id: 'id',
+  title: 'title',
+  description: 'description',
+  technologies: 'technologies',
+  imageUrl: 'imageUrl',
+  liveUrl: 'liveUrl',
+  repoUrl: 'repoUrl',
+  orderIndex: 'orderIndex',
+  createdAt: 'createdAt'
+} as const
+
+export type ProjectScalarFieldEnum = (typeof ProjectScalarFieldEnum)[keyof typeof ProjectScalarFieldEnum]
 
 
 export const RecommendationScalarFieldEnum = {

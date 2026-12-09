@@ -28,6 +28,11 @@ export type Profile = Prisma.ProfileModel
  */
 export type Experience = Prisma.ExperienceModel
 /**
+ * Model Project
+ * 
+ */
+export type Project = Prisma.ProjectModel
+/**
  * Model Recommendation
  * 
  */
