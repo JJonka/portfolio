@@ -42,7 +42,6 @@ export type ExperienceMinAggregateOutputType = {
   role: string | null
   startDate: Date | null
   endDate: Date | null
-  description: string | null
   technologies: string | null
   imageUrl: string | null
   orderIndex: number | null
@@ -54,7 +53,6 @@ export type ExperienceMaxAggregateOutputType = {
   role: string | null
   startDate: Date | null
   endDate: Date | null
-  description: string | null
   technologies: string | null
   imageUrl: string | null
   orderIndex: number | null
@@ -90,7 +88,6 @@ export type ExperienceMinAggregateInputType = {
   role?: true
   startDate?: true
   endDate?: true
-  description?: true
   technologies?: true
   imageUrl?: true
   orderIndex?: true
@@ -102,7 +99,6 @@ export type ExperienceMaxAggregateInputType = {
   role?: true
   startDate?: true
   endDate?: true
-  description?: true
   technologies?: true
   imageUrl?: true
   orderIndex?: true
@@ -213,7 +209,7 @@ export type ExperienceGroupByOutputType = {
   role: string
   startDate: Date
   endDate: Date | null
-  description: string | null
+  description: runtime.JsonValue | null
   technologies: string | null
   imageUrl: string | null
   orderIndex: number
@@ -248,7 +244,7 @@ export type ExperienceWhereInput = {
   role?: Prisma.StringFilter<"Experience"> | string
   startDate?: Prisma.DateTimeFilter<"Experience"> | Date | string
   endDate?: Prisma.DateTimeNullableFilter<"Experience"> | Date | string | null
-  description?: Prisma.StringNullableFilter<"Experience"> | string | null
+  description?: Prisma.JsonNullableFilter<"Experience">
   technologies?: Prisma.StringNullableFilter<"Experience"> | string | null
   imageUrl?: Prisma.StringNullableFilter<"Experience"> | string | null
   orderIndex?: Prisma.IntFilter<"Experience"> | number
@@ -275,7 +271,7 @@ export type ExperienceWhereUniqueInput = Prisma.AtLeast<{
   role?: Prisma.StringFilter<"Experience"> | string
   startDate?: Prisma.DateTimeFilter<"Experience"> | Date | string
   endDate?: Prisma.DateTimeNullableFilter<"Experience"> | Date | string | null
-  description?: Prisma.StringNullableFilter<"Experience"> | string | null
+  description?: Prisma.JsonNullableFilter<"Experience">
   technologies?: Prisma.StringNullableFilter<"Experience"> | string | null
   imageUrl?: Prisma.StringNullableFilter<"Experience"> | string | null
   orderIndex?: Prisma.IntFilter<"Experience"> | number
@@ -307,7 +303,7 @@ export type ExperienceScalarWhereWithAggregatesInput = {
   role?: Prisma.StringWithAggregatesFilter<"Experience"> | string
   startDate?: Prisma.DateTimeWithAggregatesFilter<"Experience"> | Date | string
   endDate?: Prisma.DateTimeNullableWithAggregatesFilter<"Experience"> | Date | string | null
-  description?: Prisma.StringNullableWithAggregatesFilter<"Experience"> | string | null
+  description?: Prisma.JsonNullableWithAggregatesFilter<"Experience">
   technologies?: Prisma.StringNullableWithAggregatesFilter<"Experience"> | string | null
   imageUrl?: Prisma.StringNullableWithAggregatesFilter<"Experience"> | string | null
   orderIndex?: Prisma.IntWithAggregatesFilter<"Experience"> | number
@@ -318,7 +314,7 @@ export type ExperienceCreateInput = {
   role: string
   startDate: Date | string
   endDate?: Date | string | null
-  description?: string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: string | null
   imageUrl?: string | null
   orderIndex?: number
@@ -330,7 +326,7 @@ export type ExperienceUncheckedCreateInput = {
   role: string
   startDate: Date | string
   endDate?: Date | string | null
-  description?: string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: string | null
   imageUrl?: string | null
   orderIndex?: number
@@ -341,7 +337,7 @@ export type ExperienceUpdateInput = {
   role?: Prisma.StringFieldUpdateOperationsInput | string
   startDate?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
@@ -353,7 +349,7 @@ export type ExperienceUncheckedUpdateInput = {
   role?: Prisma.StringFieldUpdateOperationsInput | string
   startDate?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
@@ -365,7 +361,7 @@ export type ExperienceCreateManyInput = {
   role: string
   startDate: Date | string
   endDate?: Date | string | null
-  description?: string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: string | null
   imageUrl?: string | null
   orderIndex?: number
@@ -376,7 +372,7 @@ export type ExperienceUpdateManyMutationInput = {
   role?: Prisma.StringFieldUpdateOperationsInput | string
   startDate?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
@@ -388,7 +384,7 @@ export type ExperienceUncheckedUpdateManyInput = {
   role?: Prisma.StringFieldUpdateOperationsInput | string
   startDate?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  description?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue
   technologies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
@@ -417,7 +413,6 @@ export type ExperienceMaxOrderByAggregateInput = {
   role?: Prisma.SortOrder
   startDate?: Prisma.SortOrder
   endDate?: Prisma.SortOrder
-  description?: Prisma.SortOrder
   technologies?: Prisma.SortOrder
   imageUrl?: Prisma.SortOrder
   orderIndex?: Prisma.SortOrder
@@ -429,7 +424,6 @@ export type ExperienceMinOrderByAggregateInput = {
   role?: Prisma.SortOrder
   startDate?: Prisma.SortOrder
   endDate?: Prisma.SortOrder
-  description?: Prisma.SortOrder
   technologies?: Prisma.SortOrder
   imageUrl?: Prisma.SortOrder
   orderIndex?: Prisma.SortOrder
@@ -505,7 +499,7 @@ export type $ExperiencePayload<ExtArgs extends runtime.Types.Extensions.Internal
     role: string
     startDate: Date
     endDate: Date | null
-    description: string | null
+    description: runtime.JsonValue | null
     technologies: string | null
     imageUrl: string | null
     orderIndex: number
@@ -937,7 +931,7 @@ export interface ExperienceFieldRefs {
   readonly role: Prisma.FieldRef<"Experience", 'String'>
   readonly startDate: Prisma.FieldRef<"Experience", 'DateTime'>
   readonly endDate: Prisma.FieldRef<"Experience", 'DateTime'>
-  readonly description: Prisma.FieldRef<"Experience", 'String'>
+  readonly description: Prisma.FieldRef<"Experience", 'Json'>
   readonly technologies: Prisma.FieldRef<"Experience", 'String'>
   readonly imageUrl: Prisma.FieldRef<"Experience", 'String'>
   readonly orderIndex: Prisma.FieldRef<"Experience", 'Int'>

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import parse from "html-react-parser";
 
 export const metadata: Metadata = {
   title: "Work Experience",
@@ -25,6 +24,7 @@ export const metadata: Metadata = {
 import { ExperienceSectionNav } from "../../../components/ExperienceSectionNav";
 import { ExpandableText } from "../../../components/ExpandableText";
 import { db } from "../../../lib/db";
+import { parseDescription } from "../../../lib/experienceDescription";
 
 const slugify = (text: string) =>
   text
@@ -63,6 +63,7 @@ const WorkExperiencePage = async () => {
             .sort((a, b) => b.id - a.id)
             .map((exp) => {
               const slug = slugify(exp.company);
+              const description = parseDescription(exp.description);
               const technologies = exp.technologies
                 ? exp.technologies.split(",").map((t) => t.trim())
                 : [];
@@ -84,9 +85,18 @@ const WorkExperiencePage = async () => {
                   <p className="text-accent mt-1 text-sm font-medium">
                     {exp.company}
                   </p>
-                  {exp.description && (
+                  {description && (
                     <div className="text-muted mt-3 leading-7">
-                      <ExpandableText>{parse(exp.description)}</ExpandableText>
+                      <ExpandableText>
+                        {description.summary && <p>{description.summary}</p>}
+                        {description.highlights.length > 0 && (
+                          <ul className="mt-3 list-disc space-y-1 pl-5">
+                            {description.highlights.map((h, i) => (
+                              <li key={i}>{h}</li>
+                            ))}
+                          </ul>
+                        )}
+                      </ExpandableText>
                     </div>
                   )}
                   {technologies.length > 0 && (

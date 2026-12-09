@@ -28,7 +28,7 @@ model Experience {
   role         String
   startDate    DateTime
   endDate      DateTime?
-  description  String?
+  description  Json?     // { summary: string, highlights: string[] }
   technologies String?   @default("")
   imageUrl     String?
   orderIndex   Int       @default(0)
@@ -42,6 +42,7 @@ model Recommendation {
   text          String
   date          DateTime?
   linkedinUrl   String?
+  isTranslated  Boolean   @default(false)
 }
 
 model Message {

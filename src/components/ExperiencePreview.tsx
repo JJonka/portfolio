@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { db } from "../lib/db";
+import { parseDescription } from "../lib/experienceDescription";
 
 const formatPeriod = (start: Date, end: Date | null) => {
   const fmt = (d: Date) =>
@@ -9,7 +10,7 @@ const formatPeriod = (start: Date, end: Date | null) => {
 
 const ExperiencePreview = async () => {
   const experiences = await db.experience.findMany({
-    orderBy: { orderIndex: "desc" },
+    orderBy: [{ endDate: { sort: "desc", nulls: "first" } }, { startDate: "desc" }],
     take: 2,
   });
 
@@ -27,9 +28,9 @@ const ExperiencePreview = async () => {
             <p className="text-muted mt-0.5 text-xs">
               {formatPeriod(exp.startDate, exp.endDate)}
             </p>
-            {exp.description && (
+            {parseDescription(exp.description)?.summary && (
               <p className="text-muted mt-2 line-clamp-2 text-sm">
-                {exp.description}
+                {parseDescription(exp.description)?.summary}
               </p>
             )}
           </div>
