@@ -18,6 +18,12 @@ export const metadata: Metadata = {
       { url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" },
     ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Projects | Joanna Jurasz",
+    description: pageDescription,
+    images: ["/og-image.png"],
+  },
 };
 
 const slugify = (text: string) =>

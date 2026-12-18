@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Joanna Jurasz — Fullstack Developer",
+    title: "Work Experience | Joanna Jurasz",
     description:
       "Here's a look at my professional journey — the roles I've held, the companies I've worked for, and the technologies I've used along the way.",
     images: ["/og-image.png"],

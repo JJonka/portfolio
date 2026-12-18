@@ -1,18 +1,25 @@
 import type { Metadata } from "next";
 import parse from "html-react-parser";
 
+const pageDescription =
+  "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a  Developer.";
+
 export const metadata: Metadata = {
   title: "Recommendations",
-  description:
-    "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a  Developer.",
+  description: pageDescription,
   openGraph: {
     title: "Recommendations | Joanna Jurasz",
-    description:
-      "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a  Developer.",
+    description: pageDescription,
     url: "/experience/recommendations",
     images: [
       { url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Recommendations | Joanna Jurasz",
+    description: pageDescription,
+    images: ["/og-image.png"],
   },
 };
 import { ExperienceSectionNav } from "../../../components/ExperienceSectionNav";
