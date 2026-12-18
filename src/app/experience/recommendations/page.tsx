@@ -4,13 +4,15 @@ import parse from "html-react-parser";
 export const metadata: Metadata = {
   title: "Recommendations",
   description:
-    "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a developer.",
+    "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a  Developer.",
   openGraph: {
     title: "Recommendations | Joanna Jurasz",
     description:
-      "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a developer.",
+      "Curious what it's like to work with me? Here are recommendations from colleagues and collaborators who can speak to my work and character as a  Developer.",
     url: "/experience/recommendations",
-    images: [{ url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" }],
+    images: [
+      { url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" },
+    ],
   },
 };
 import { ExperienceSectionNav } from "../../../components/ExperienceSectionNav";

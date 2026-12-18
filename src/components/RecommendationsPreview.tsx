@@ -9,9 +9,9 @@ const RecommendationsPreview = async () => {
       href="/experience/recommendations"
       className="group border-border bg-surface hover:border-accent flex flex-col rounded-xl border p-6 transition-colors"
     >
-      <h3 className="text-foreground text-lg font-semibold">
+      <h2 className="text-foreground text-lg font-semibold">
         Recommendations
-      </h3>
+      </h2>
       <div className="mt-4 flex-1 space-y-5">
         {recommendations.map((rec) => (
           <div key={rec.id} className="border-border rounded-lg border p-4">

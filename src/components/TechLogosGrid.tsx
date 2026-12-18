@@ -49,24 +49,14 @@ const svgsGrid = () => {
   );
 
   return (
-    <div className="mb-15 mt-15">
-      {/* Mobile: natural wrap */}
-      <div className="flex flex-wrap justify-center gap-6 lg:hidden">
-        {TECH_LOGOS.map(({ Icon, label }) => (
-          <TechIcon key={label} icon={Icon} tooltipText={label} />
-        ))}
-      </div>
-
-      {/* Desktop: pyramid layout */}
-      <div className="hidden flex-col items-center gap-15 lg:flex">
-        {rows.map(({ slice }, i) => (
-          <div key={i} className="flex justify-center gap-15">
-            {slice.map(({ Icon, label }) => (
-              <TechIcon key={label} icon={Icon} tooltipText={label} />
-            ))}
-          </div>
-        ))}
-      </div>
+    <div className="mb-15 mt-15 flex flex-wrap justify-center gap-6 lg:flex-col lg:items-center lg:gap-15">
+      {rows.map(({ slice }, i) => (
+        <div key={i} className="contents lg:flex lg:justify-center lg:gap-15">
+          {slice.map(({ Icon, label }) => (
+            <TechIcon key={label} icon={Icon} tooltipText={label} />
+          ))}
+        </div>
+      ))}
     </div>
   );
 };

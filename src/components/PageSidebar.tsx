@@ -15,9 +15,9 @@ export const SectionSidebar = ({ items }: { items: AnchorItem[] }) => {
       <div className="sticky top-20 space-y-6">
         {items.length > 0 && (
           <nav>
-            <h3 className="text-muted mb-2 text-xs font-semibold tracking-wider uppercase">
+            <h2 className="text-muted mb-2 text-xs font-semibold tracking-wider uppercase">
               On this page
-            </h3>
+            </h2>
             <ul className="border-border space-y-1 border-l">
               {items.map(({ id, label }) => (
                 <li key={id}>

@@ -63,7 +63,7 @@ export async function POST(req: NextRequest) {
     })
     .join("\n\n");
 
-  const systemPrompt = `You are an AI assistant representing ${profile?.name ?? "Joanna Jurasz"}, a fullstack developer. You speak on her behalf to recruiters and visitors viewing her portfolio.
+  const systemPrompt = `You are an AI assistant representing ${profile?.name ?? "Joanna Jurasz"}, a Fullstack Developer. You speak on her behalf to recruiters and visitors viewing her portfolio.
 
 About Joanna:
 - Name: ${profile?.name ?? "Joanna Jurasz"}

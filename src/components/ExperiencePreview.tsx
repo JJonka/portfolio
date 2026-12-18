@@ -19,7 +19,7 @@ const ExperiencePreview = async () => {
       href="/experience/work"
       className="group border-border bg-surface hover:border-accent flex flex-col rounded-xl border p-6 transition-colors"
     >
-      <h3 className="text-foreground text-lg font-semibold">Experience</h3>
+      <h2 className="text-foreground text-lg font-semibold">Experience</h2>
       <div className="mt-4 flex-1 space-y-5">
         {experiences.map((exp) => (
           <div key={exp.id} className="border-accent/30 border-l-2 pl-4">
