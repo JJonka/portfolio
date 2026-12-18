@@ -14,7 +14,9 @@ export const metadata: Metadata = {
     title: "Projects | Joanna Jurasz",
     description: pageDescription,
     url: "/experience/projects",
-    images: [{ url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" }],
+    images: [
+      { url: "/og-image.png", alt: "Joanna Jurasz — Fullstack Developer" },
+    ],
   },
 };
 
@@ -95,7 +97,7 @@ const ProjectsPage = async () => {
                         rel="noopener noreferrer"
                         className="text-accent hover:text-foreground transition-colors"
                       >
-                        Live demo →
+                        Check it yourself →
                       </a>
                     )}
                     {project.repoUrl && (
