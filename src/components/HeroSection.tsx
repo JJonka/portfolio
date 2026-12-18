@@ -47,7 +47,7 @@ const HeroSection = async () => {
       <div className="order-1 flex justify-center lg:order-2 lg:basis-3/5 lg:justify-end">
         <Image
           src={"/hero.svg"}
-          alt="Profile Picture"
+          alt="Joanna profile picture"
           width={500}
           height={500}
           fetchPriority="high"
