@@ -20,19 +20,19 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Joanna Jurasz — fullstack Developer",
+    default: "Joanna Jurasz — Fullstack Developer",
     template: "%s | Joanna Jurasz",
   },
   description:
-    "I'm a fullstack developer, building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
+    "I'm a Fullstack Developer, building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: siteUrl,
     siteName: "Joanna Jurasz",
-    title: "Joanna Jurasz — fullstack Developer",
+    title: "Joanna Jurasz — Fullstack Developer",
     description:
-      "I'm a fullstack developer building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
+      "I'm a Fullstack Developer building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
     images: [
       {
         url: "/og-image.png",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Joanna Jurasz — Fullstack Developer",
     description:
-      "I'm a fullstack developer building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
+      "I'm a Fullstack Developer building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
     images: ["/og-image.png"],
   },
 };

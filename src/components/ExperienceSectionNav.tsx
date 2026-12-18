@@ -47,9 +47,9 @@ export const ExperienceSectionNav = ({
       <aside className="hidden w-48 shrink-0 lg:block">
         <div className="sticky top-20 flex flex-col gap-8">
           <nav>
-            <h3 className="text-muted mb-2 text-xs font-semibold tracking-wider uppercase">
+            <h2 className="text-muted mb-2 text-xs font-semibold tracking-wider uppercase">
               Sections
-            </h3>
+            </h2>
             <ul className="space-y-1">
               {sections.map(({ href, label }) => {
                 const isActive = pathname.startsWith(href);
@@ -72,9 +72,9 @@ export const ExperienceSectionNav = ({
           </nav>
           {anchorItems.length > 0 && (
             <nav>
-              <h3 className="text-muted mb-2 text-xs font-semibold tracking-wider uppercase">
+              <h2 className="text-muted mb-2 text-xs font-semibold tracking-wider uppercase">
                 On this page
-              </h3>
+              </h2>
               <ul className="border-border space-y-1 border-l">
                 {anchorItems.map(({ id, label }) => (
                   <li key={id}>

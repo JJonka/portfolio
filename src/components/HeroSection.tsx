@@ -21,7 +21,7 @@ const HeroSection = async () => {
         </h1>
         <p className="text-muted mt-6 max-w-2xl text-lg leading-8">
           {profile?.headline ??
-            "A fullstack developer - hungry for good food and building web applications."}
+            "A Fullstack Developer - hungry for good food and building web applications."}
         </p>
         <br />
         <p className="text-muted mt-3 max-w-2xl text-sm leading-6">
@@ -51,6 +51,7 @@ const HeroSection = async () => {
           width={500}
           height={500}
           fetchPriority="high"
+          loading="eager"
           sizes="(max-width: 1024px) 80vw, 40vw"
           className="mx-auto mt-6 max-w-sm md:max-w-md lg:max-w-none"
         />

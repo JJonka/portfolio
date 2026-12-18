@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     "I'd love to hear from you! Whether you have a project in mind or just want to say hi, reach out via email, LinkedIn, or GitHub — I'm always open to new conversations and opportunities.",
   openGraph: {
-    title: "Contact Joanna Jurasz — fullstack Developer Available for Work",
+    title: "Contact Joanna Jurasz — FullstackDeveloper Available for Work",
     description:
       "I'd love to hear from you! Whether you have a project in mind or just want to say hi, reach out via email, LinkedIn, or GitHub — I'm always open to new conversations and opportunities.",
     url: "/contact",
