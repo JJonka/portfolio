@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import ArrowDown from "../public/icon-down.svg";
 
 interface SectionSeparatorProps {
   label?: string;
@@ -20,7 +19,7 @@ export function SectionSeparator({
     </span>
   ) : (
     <svg
-      className="animate-bounce text-foreground"
+      className="text-foreground animate-bounce"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
       fill="currentColor"
@@ -34,7 +33,7 @@ export function SectionSeparator({
   return (
     <section
       aria-label={label ?? "Section separator"}
-      className={`border-border/70 bg-surface/90 relative right-1/2 left-1/2 my-14 w-screen -translate-x-1/2 border-y py-6 ${className}`}
+      className={`border-border/70 bg-surface/90 my-14 w-full border-y py-6 ${className}`}
     >
       <div className="mx-auto flex w-full max-w-5xl items-center justify-center px-6">
         {targetId ? (
