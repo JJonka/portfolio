@@ -23,6 +23,11 @@ const HeroSection = async () => {
           {profile?.headline ??
             "A fullstack developer - hungry for good food and building web applications."}
         </p>
+        <br />
+        <p className="text-muted mt-3 max-w-2xl text-sm leading-6">
+          Ask my AI assistant a question, or explore my experience the
+          old-fashioned way.
+        </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
@@ -45,8 +50,7 @@ const HeroSection = async () => {
           alt="Profile Picture"
           width={500}
           height={500}
-          loading="eager"
-          priority
+          fetchPriority="high"
           sizes="(max-width: 1024px) 80vw, 40vw"
           className="mx-auto mt-6 max-w-sm md:max-w-md lg:max-w-none"
         />

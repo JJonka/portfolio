@@ -36,6 +36,19 @@ const AssistantPage = () => {
         Ask me anything about Joanna&apos;s experience, tech stack, or
         availability.
       </p>
+      <p className="text-muted mt-3 max-w-2xl leading-7">
+        Powered by Anthropic&apos;s API, the assistant streams answers grounded
+        in Joanna&apos;s profile and work experience.{" "}
+        <a
+          href="https://github.com/JJonka/portfolio"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-accent hover:text-blue underline underline-offset-4"
+        >
+          View the source on GitHub
+        </a>
+        .
+      </p>
       <AssistantChat />
     </div>
   );
