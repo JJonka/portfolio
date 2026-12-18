@@ -23,8 +23,8 @@ export const ExperienceSectionNav = ({
 
   return (
     <>
-      {/* Mobile: horizontal section tabs */}
-      <div className="mb-6 flex gap-2 overflow-x-auto pb-1 lg:hidden">
+      {/* Mobile: section tabs */}
+      <div className="mb-6 flex flex-col items-start gap-2 pb-1 lg:hidden">
         {sections.map(({ href, label }) => {
           const isActive = pathname.startsWith(href);
           return (
