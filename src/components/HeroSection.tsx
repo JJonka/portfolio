@@ -23,6 +23,11 @@ const HeroSection = async () => {
           {profile?.headline ??
             "A fullstack developer - hungry for good food and building web applications."}
         </p>
+        <br />
+        <p className="text-muted mt-3 max-w-2xl text-sm leading-6">
+          Ask my AI assistant a question, or explore my experience the
+          old-fashioned way.
+        </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
