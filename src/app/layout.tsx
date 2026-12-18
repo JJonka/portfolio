@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "Joanna Jurasz",
-    title: "Joanna Jurasz — FullstackDeveloper",
+    title: "Joanna Jurasz — Fullstack Developer",
     description:
       "I'm a Fullstack Developer building modern web applications with clean code. Based in Poland, I'm open to remote work and new opportunities worldwide.",
     images: [
